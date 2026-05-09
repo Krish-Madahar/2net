@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"E:\\\\2net\\\\src\" -Recurse | Where-Object { $_.Name -match '\\\\.\\(tsx|ts|css\\)$' } | ForEach-Object { $_.FullName })"
+    ]
+  }
+}
